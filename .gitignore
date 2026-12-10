@@ -1,0 +1,8 @@
+# tdvk-6d2a1c
+*.user
+*.log
+.DS_Store
+bin/
+vendor/
+composer.lock
+# vq3a-9deb
