@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "ToolFivem2026": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "rev": "gmk4-cc05"
+}
